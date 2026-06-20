@@ -1,0 +1,6 @@
+{
+  "name": "Cooking To-Do List",
+  "description": "An AI-powered meal planner that generates personalized Breakfast, Lunch, and Dinner plans, shopping lists, substitutions, and budget feasibility evaluations based on your busy day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
